@@ -1,6 +1,6 @@
 # Bard — Feedback & Issue Tracker
 
-This is the public feedback tracker for **Bard**, a multi-platform music player for your local music library. Bard is available as a web app, a desktop app (macOS / Windows / Linux), and an iOS app (in development).
+This is the public feedback tracker for **Bard**, a multi-platform music player for your local music library. Bard is available as a desktop app (macOS / Windows / Linux) and an iOS app (in development).
 
 Use this repository to report bugs or request enhancements.
 
@@ -28,7 +28,6 @@ Use this repository to report bugs or request enhancements.
 
 | Platform | Status |
 |----------|--------|
-| Web app | Available |
 | Desktop (macOS / Windows / Linux) | Available |
 | iOS | In development (beta) |
 

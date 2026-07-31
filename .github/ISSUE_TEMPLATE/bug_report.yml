@@ -13,7 +13,6 @@ body:
       label: Platform
       description: Where did you encounter the bug?
       options:
-        - Web app
         - Desktop — macOS
         - Desktop — Windows
         - Desktop — Linux
@@ -68,7 +67,7 @@ body:
     id: environment
     attributes:
       label: Environment details
-      description: OS version, browser (for web app), device model (for iOS), audio formats involved, etc.
-      placeholder: "macOS 15.2, Safari 18, library on a NAS over SMB"
+      description: OS version, device model (for iOS), audio formats involved, etc.
+      placeholder: "macOS 15.2, library on a NAS over SMB"
     validations:
       required: false
