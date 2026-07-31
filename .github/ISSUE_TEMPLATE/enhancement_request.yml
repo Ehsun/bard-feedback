@@ -1,0 +1,51 @@
+name: 💡 Enhancement Request
+description: Suggest a new feature or improvement for Bard
+title: "[Enhancement]: "
+labels: ["enhancement", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the suggestion! Please search existing issues first — if your idea is already there, add a 👍 reaction instead of filing a duplicate.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Which platform is this for?
+      multiple: true
+      options:
+        - Web app
+        - Desktop (macOS / Windows / Linux)
+        - iOS
+        - Server / backend
+        - All platforms
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe the situation or frustration that motivates this request.
+      placeholder: I have a large classical music collection and there's no way to browse by composer...
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: What would you like to see happen?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Any workarounds you're using today, or other approaches that could work?
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Mockups, screenshots from other apps, links — anything that helps explain the idea.
+    validations:
+      required: false
